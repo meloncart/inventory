@@ -1,0 +1,17 @@
+# ===================================
+#  Form Behavior Config
+# ===================================
+
+name: Warehouse
+form: $/meloncart/inventory/models/warehouse/fields.yaml
+modelClass: Meloncart\Inventory\Models\Warehouse
+
+create:
+    title: Create Warehouse
+    redirect: meloncart/inventory/warehouses/update/:id
+    redirectClose: meloncart/inventory/warehouses
+
+update:
+    title: Edit Warehouse
+    redirect: meloncart/inventory/warehouses
+    redirectClose: meloncart/inventory/warehouses

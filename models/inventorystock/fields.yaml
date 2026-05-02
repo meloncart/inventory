@@ -1,0 +1,21 @@
+# ===================================
+#  Field Definitions
+# ===================================
+
+fields:
+    warehouse:
+        label: Warehouse
+        type: relation
+        span: full
+
+    quantity:
+        label: Quantity
+        type: number
+        span: auto
+
+    reserved:
+        label: Reserved
+        type: number
+        span: auto
+        disabled: true
+        comment: Reserved by pending orders.

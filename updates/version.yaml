@@ -1,0 +1,6 @@
+v1.0.1: First version of Inventory
+v1.0.2:
+    - Set up warehouse tables
+    - 000001_create_warehouses.php
+    - 000002_create_warehouse_sites.php
+    - 000003_create_inventory_stocks.php

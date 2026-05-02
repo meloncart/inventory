@@ -1,0 +1,40 @@
+# ===================================
+#  Column Definitions
+# ===================================
+
+columns:
+    name:
+        label: Name
+        searchable: true
+
+    code:
+        label: Code
+        searchable: true
+
+    is_enabled:
+        label: Enabled
+        type: switch
+
+    city:
+        label: City
+
+    country:
+        label: Country
+        relation: country
+        select: name
+
+    inventory_stocks:
+        label: Stock Records
+        relation: inventory_stocks
+        relationCount: true
+        sortable: false
+
+    created_at:
+        label: Created
+        type: timetense
+        invisible: true
+
+    updated_at:
+        label: Updated
+        type: timetense
+        invisible: true

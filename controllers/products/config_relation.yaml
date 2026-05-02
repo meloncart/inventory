@@ -1,0 +1,25 @@
+# ===================================
+#  Relation Config Extension for Shop Products
+# ===================================
+
+inventory_stocks:
+    label: Stock
+    popupSize: small
+    view:
+        list: $/meloncart/inventory/models/inventorystock/columns.yaml
+        toolbarButtons: create|delete
+    manage:
+        form: $/meloncart/inventory/models/inventorystock/fields.yaml
+    customMessages:
+        buttonCreate: Add Stock
+
+variants[inventory_stocks]:
+    label: Stock
+    popupSize: small
+    view:
+        list: $/meloncart/inventory/models/inventorystock/columns.yaml
+        toolbarButtons: create|delete
+    manage:
+        form: $/meloncart/inventory/models/inventorystock/fields.yaml
+    customMessages:
+        buttonCreate: Add Stock

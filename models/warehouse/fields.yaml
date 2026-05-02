@@ -1,0 +1,87 @@
+# ===================================
+#  Field Definitions
+# ===================================
+
+tabs:
+    fields:
+        name:
+            label: Name
+            type: text
+            tab: Warehouse
+            span: auto
+
+        code:
+            label: Code
+            type: text
+            tab: Warehouse
+            span: auto
+            preset:
+                field: name
+                type: slug
+
+        is_enabled:
+            label: Enabled
+            type: checkbox
+            tab: Warehouse
+            default: true
+
+        description:
+            label: Description
+            type: textarea
+            size: small
+            tab: Warehouse
+
+        sites:
+            label: Sites
+            type: relation
+            tab: Warehouse
+            span: full
+            commentAbove: Assign this warehouse to sites for fulfillment. Set priority per site (lower = preferred).
+
+        address_line1:
+            label: Address
+            type: text
+            tab: Address
+            span: full
+
+        city:
+            label: City
+            type: text
+            tab: Address
+            span: auto
+
+        zip:
+            label: Postal / ZIP Code
+            type: text
+            tab: Address
+            span: auto
+
+        country:
+            label: Country
+            type: relation
+            tab: Address
+            span: auto
+
+        state:
+            label: State / Province
+            type: relation
+            tab: Address
+            span: auto
+
+        contact_name:
+            label: Contact Name
+            type: text
+            tab: Contact
+            span: auto
+
+        contact_email:
+            label: Contact Email
+            type: text
+            tab: Contact
+            span: auto
+
+        contact_phone:
+            label: Contact Phone
+            type: text
+            tab: Contact
+            span: auto

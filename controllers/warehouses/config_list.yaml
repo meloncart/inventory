@@ -1,0 +1,10 @@
+# ===================================
+#  List Behavior Config
+# ===================================
+
+title: Warehouses
+list: $/meloncart/inventory/models/warehouse/columns.yaml
+modelClass: Meloncart\Inventory\Models\Warehouse
+recordUrl: meloncart/inventory/warehouses/update/:id
+recordsPerPage: 20
+noRecordsMessage: There are no warehouses.

@@ -1,0 +1,20 @@
+# ===================================
+#  Column Definitions
+# ===================================
+
+columns:
+    warehouse:
+        label: Warehouse
+        relation: warehouse
+        select: name
+
+    quantity:
+        label: Quantity
+
+    reserved:
+        label: Reserved
+
+    salable:
+        label: Salable
+        type: selectable
+        sortable: false
